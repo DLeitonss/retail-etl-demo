@@ -1,0 +1,7 @@
+source,source_file,source_row,reason,transaction_id,line_no
+alpha,alpha_sales.csv,43,quantity_invalid,,
+alpha,alpha_sales.csv,44,conflicting_key,T001,1
+beta,beta_sales.csv,43,quantity_invalid,,
+beta,beta_sales.csv,44,unknown_sku,,
+gamma,gamma_sales.xlsx,43,quantity_invalid,,
+gamma,gamma_sales.xlsx,44,date_invalid,,

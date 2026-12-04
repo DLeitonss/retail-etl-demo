@@ -1,0 +1,224 @@
+{
+  "synthetic": true,
+  "runs": [
+    {
+      "run_id": "78f759f3-b654-4ce0-a3cc-43ecbf60959d",
+      "started_utc": "2026-12-04T21:49:57.183951+00:00",
+      "inserted": 120,
+      "unchanged": 0,
+      "duplicates": 3,
+      "rejected": 6,
+      "input_rows": 129,
+      "elapsed_seconds": 0.019534,
+      "by_source": [
+        {
+          "source": "alpha",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "alpha",
+          "outcome": "inserted",
+          "rows": 40
+        },
+        {
+          "source": "alpha",
+          "outcome": "rejected",
+          "rows": 2
+        },
+        {
+          "source": "beta",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "beta",
+          "outcome": "inserted",
+          "rows": 40
+        },
+        {
+          "source": "beta",
+          "outcome": "rejected",
+          "rows": 2
+        },
+        {
+          "source": "gamma",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "gamma",
+          "outcome": "inserted",
+          "rows": 40
+        },
+        {
+          "source": "gamma",
+          "outcome": "rejected",
+          "rows": 2
+        }
+      ],
+      "quarantine": [
+        {
+          "source": "alpha",
+          "source_file": "alpha_sales.csv",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "alpha",
+          "source_file": "alpha_sales.csv",
+          "source_row": 44,
+          "reason": "conflicting_key",
+          "transaction_id": "T001",
+          "line_no": 1
+        },
+        {
+          "source": "beta",
+          "source_file": "beta_sales.csv",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "beta",
+          "source_file": "beta_sales.csv",
+          "source_row": 44,
+          "reason": "unknown_sku",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "gamma",
+          "source_file": "gamma_sales.xlsx",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "gamma",
+          "source_file": "gamma_sales.xlsx",
+          "source_row": 44,
+          "reason": "date_invalid",
+          "transaction_id": null,
+          "line_no": null
+        }
+      ]
+    },
+    {
+      "run_id": "32ca1b18-81e8-495e-9442-94586c3e103d",
+      "started_utc": "2026-12-04T21:49:58.923529+00:00",
+      "inserted": 0,
+      "unchanged": 120,
+      "duplicates": 3,
+      "rejected": 6,
+      "input_rows": 129,
+      "elapsed_seconds": 0.020298,
+      "by_source": [
+        {
+          "source": "alpha",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "alpha",
+          "outcome": "rejected",
+          "rows": 2
+        },
+        {
+          "source": "alpha",
+          "outcome": "unchanged",
+          "rows": 40
+        },
+        {
+          "source": "beta",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "beta",
+          "outcome": "rejected",
+          "rows": 2
+        },
+        {
+          "source": "beta",
+          "outcome": "unchanged",
+          "rows": 40
+        },
+        {
+          "source": "gamma",
+          "outcome": "duplicates",
+          "rows": 1
+        },
+        {
+          "source": "gamma",
+          "outcome": "rejected",
+          "rows": 2
+        },
+        {
+          "source": "gamma",
+          "outcome": "unchanged",
+          "rows": 40
+        }
+      ],
+      "quarantine": [
+        {
+          "source": "alpha",
+          "source_file": "alpha_sales.csv",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "alpha",
+          "source_file": "alpha_sales.csv",
+          "source_row": 44,
+          "reason": "conflicting_key",
+          "transaction_id": "T001",
+          "line_no": 1
+        },
+        {
+          "source": "beta",
+          "source_file": "beta_sales.csv",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "beta",
+          "source_file": "beta_sales.csv",
+          "source_row": 44,
+          "reason": "unknown_sku",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "gamma",
+          "source_file": "gamma_sales.xlsx",
+          "source_row": 43,
+          "reason": "quantity_invalid",
+          "transaction_id": null,
+          "line_no": null
+        },
+        {
+          "source": "gamma",
+          "source_file": "gamma_sales.xlsx",
+          "source_row": 44,
+          "reason": "date_invalid",
+          "transaction_id": null,
+          "line_no": null
+        }
+      ]
+    }
+  ],
+  "warehouse": {
+    "lines": 120,
+    "units": 326,
+    "revenue_cents": 614571900
+  }
+}
